@@ -7,5 +7,7 @@ Two images to illustrate Red memory management:
 and:
 ![Memory 2 (source qtXie)](http://niutouren1.u.qiniudn.com/20131204213646656.png)
 
+Both these images are made by qtXie.
+
 
 
