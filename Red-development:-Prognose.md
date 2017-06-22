@@ -42,5 +42,6 @@ From the Trello board:
 
 This gives the next graphic
 
+![Past, present and future](https://github.com/iArnold/reddevdoc/blob/master/2017-06-22_131716.jpg)
 
 And thus a prediction that Red 1.0.0 is to be expected not before (the end of) the year 2020.
